@@ -1,0 +1,62 @@
+/* Tema do ERP com as cores da Mandey — regras de uso em docs/identidade_visual.md (dec. 516).
+   Tailwind CSS 4 (executável standalone, sem Node.js) + daisyUI 5: os arquivos daisyui.mjs e daisyui-theme.mjs
+   (da página de versões do daisyUI) ficam ao lado deste CSS. No layout base (tarefa 1.8), este é o CSS de entrada do Tailwind.
+   Fonte Inter (livre) hospedada no próprio servidor, em static/fontes/ (sem CDN). */
+@import "tailwindcss";
+@source not "./tailwindcss";
+@source not "./daisyui{,*}.mjs";
+@plugin "./daisyui.mjs" {
+  themes: false;
+}
+
+@plugin "./daisyui-theme.mjs" {
+  name: "mandey";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  /* Fundos e texto */
+  --color-base-100: #FFFFFF;      /* cartões, formulários e tabelas */
+  --color-base-200: #F3F2F1;      /* fundo das telas (cinza da marca a 12%) */
+  --color-base-300: #E6E5E2;      /* bordas e divisões (cinza da marca a 25%) */
+  --color-base-content: #1D2333;  /* texto (15,7:1 no branco) */
+
+  /* Cores da marca (manual de identidade visual) */
+  --color-primary: #222F5B;       /* azul Mandey: menu, ações principais, títulos e links */
+  --color-primary-content: #FFFFFF;
+  --color-secondary: #EC661C;     /* laranja Mandey: destaque; nunca situação nem texto pequeno */
+  --color-secondary-content: #1D2333;
+  --color-accent: #9D968B;        /* cinza da marca: só decoração */
+  --color-accent-content: #1D2333;
+  --color-neutral: #494949;       /* cinza-escuro da marca */
+  --color-neutral-content: #FFFFFF;
+
+  /* Situações e avisos (fora da marca, para não confundir com o laranja) */
+  --color-info: #0369A1;
+  --color-info-content: #FFFFFF;
+  --color-success: #15803D;
+  --color-success-content: #FFFFFF;
+  --color-warning: #FACC15;
+  --color-warning-content: #422006;
+  --color-error: #C62828;
+  --color-error-content: #FFFFFF;
+
+  /* Forma: cantos discretos, sem sombra nem textura (telas densas de dados) */
+  --radius-selector: 0.5rem;
+  --radius-field: 0.375rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fontes/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fontes/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fontes/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fontes/inter-latin-700-normal.woff2") format("woff2"); }

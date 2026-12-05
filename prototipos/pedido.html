@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="mandey" data-menu="aberto" class="group">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedido 100245 — App Mandey (protótipo)</title>
+<link rel="icon" href="assets/favicon-32.png">
+<link rel="stylesheet" href="assets/estilo.css">
+<script src="assets/prototipo.js" defer></script>
+</head>
+<body class="bg-base-200 text-base-content font-sans antialiased">
+<div class="flex min-h-screen">
+  <aside class="fixed inset-y-0 left-0 z-20 flex w-60 flex-col bg-primary text-primary-content transition-[width] group-data-[menu=recolhido]:w-16">
+    <div class="flex items-center gap-2 px-4 pt-5 pb-4 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-2">
+      <img src="assets/mandey_logo_branco.png" alt="Mandey" class="h-auto w-40 group-data-[menu=recolhido]:hidden">
+      <img src="assets/mandey_simbolo_branco.png" alt="Mandey" class="hidden h-8 w-auto group-data-[menu=recolhido]:block">
+    </div>
+    <label class="input input-sm mx-3 mb-2 w-auto border-white/20 bg-white/10 text-primary-content group-data-[menu=recolhido]:hidden">
+      <svg class="size-4 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+      <input type="search" class="placeholder:text-primary-content/70" placeholder="Buscar">
+      <kbd class="kbd kbd-xs border-white/20 bg-white/10 text-primary-content">Ctrl K</kbd>
+    </label>
+    <nav class="flex-1 overflow-y-auto px-2 text-sm">
+<a href="index.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Início</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Vendas</p>
+<a href="orcamento.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Orçamentos</span></a>
+<a href="pedidos.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 bg-white/15 font-semibold text-white before:absolute before:inset-y-1 before:left-0 before:w-1 before:rounded-full before:bg-secondary before:content-['']"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.5 11h11L21 7H7"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Pedidos</span></a>
+<a href="liberacoes.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Fila de liberações</span><span class="badge badge-secondary badge-sm ml-auto font-semibold group-data-[menu=recolhido]:hidden">4</span></a>
+<a href="cliente.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.8-3.4 3.2-5 6-5s5.2 1.6 6 5"/><path d="M16 4.5a3 3 0 0 1 0 6M18 15c1.6.6 2.6 2.2 3 5"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Clientes</span></a>
+<a href="relatorio.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Relatórios</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Estoque</p>
+<a href="entrada.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Entrada de mercadoria</span></a>
+<a href="estoque.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16v11H4z"/><path d="M3 5h18v4H3z"/><path d="M10 13h4"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Saldos e Kardex</span></a>
+<a href="produto.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="m4 7 8 4 8-4M12 11v10"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Produtos</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Financeiro</p>
+<a href="titulos.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M8.5 13l3.5 3.5 3.5-3.5"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Contas a receber</span></a>
+<a href="pagar.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 16.5v-9M8.5 11 12 7.5l3.5 3.5"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Contas a pagar</span></a>
+<a href="encontro.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3"/><path d="M20 16H7l3 3"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Encontro de contas</span></a>
+<a href="caixa.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v12H3z"/><path d="M3 11h18"/><path d="M16 15h2"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Caixa</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Sistema</p>
+<a href="contabilidade.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Contabilidade</span></a>
+<a href="configuracoes.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Configurações</span></a>
+    </nav>
+    <button type="button" data-recolher-menu class="mx-2 mb-2 flex items-center gap-2 rounded-md px-3 py-2 text-xs text-primary-content/80 hover:bg-white/10 group-data-[menu=recolhido]:justify-center" title="Recolher ou abrir o menu">
+      <svg class="size-4 transition-transform group-data-[menu=recolhido]:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="15 6 9 12 15 18"/></svg>
+      <span class="group-data-[menu=recolhido]:hidden">Recolher menu</span>
+    </button>
+    <p class="px-5 pb-3 text-xs text-primary-content/70 group-data-[menu=recolhido]:hidden">Protótipo · dados fictícios</p>
+  </aside>
+
+  <div class="ml-60 flex min-w-0 flex-1 flex-col group-data-[menu=recolhido]:ml-16">
+    <div class="bg-secondary px-6 py-1 text-center text-xs font-semibold text-secondary-content">PROTÓTIPO — telas sem banco de dados, só para validar o layout e o fluxo (tarefa 0.15)</div>
+    <header class="sticky top-0 z-10 flex h-14 items-center gap-4 border-b border-base-300 bg-base-100 px-6">
+      <div class="breadcrumbs text-sm text-base-content/70"><ul><li>Vendas</li><li><a href="pedidos.html">Pedidos</a></li><li class="font-medium text-base-content">Pedido 100245</li></ul></div>
+      <div class="flex-1"></div>
+      <button class="btn btn-ghost btn-sm gap-2 font-medium" title="Trocar de empresa">
+        <span class="size-2.5 rounded-full bg-secondary"></span>Mandey <span class="font-normal text-base-content/70">empresa 1</span>
+        <svg class="size-4 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="indicator">
+        <span class="indicator-item badge badge-secondary badge-xs font-semibold">4</span>
+        <button class="btn btn-ghost btn-sm btn-circle" aria-label="Notificações">
+          <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        </button>
+      </div>
+      <div class="flex items-center gap-2">
+        <div class="avatar avatar-placeholder"><div class="w-8 rounded-full bg-primary text-primary-content"><span class="text-xs font-semibold">AS</span></div></div>
+        <span class="text-sm">Ana Souza</span>
+      </div>
+    </header>
+
+    <main class="flex-1 px-6 pt-5 pb-32">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <div class="flex flex-wrap items-center gap-3">
+            <h1 class="text-2xl font-bold tracking-tight text-primary">Pedido 100245</h1>
+            <span class="badge badge-warning badge-sm font-medium whitespace-nowrap">Aguardando aprovação</span>
+            <span class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-base-300 bg-base-100 px-2 py-0.5 text-xs font-medium"><span class="size-2 rounded-full bg-secondary"></span>Urgente</span>
+          </div>
+          <p class="mt-1 text-sm text-base-content/70">Lançado hoje às 09:12 por Ana Souza · Documento gerencial ao faturar · Tipo de nota: A combinar</p>
+        </div>
+        <div class="flex shrink-0 gap-2">
+          <button class="btn btn-sm btn-outline">Copiar pedido</button>
+          <button class="btn btn-sm btn-outline">Imprimir <kbd class="kbd kbd-xs">F9</kbd></button>
+        </div>
+      </div>
+
+      <div role="alert" class="alert mt-4 items-start border-warning bg-warning/20"><svg class="mt-0.5 size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3z"/><line x1="12" y1="10" x2="12" y2="14"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg>
+        <div class="text-sm">
+          <p class="font-semibold">O pedido precisa de liberação para ser aprovado</p>
+          <ul class="mt-1 list-disc pl-5">
+            <li>Crédito: o valor a prazo passa o disponível do cliente (R$ 1.250,00) em R$ 714,44.</li>
+            <li>Margem: o item 100845 está com 6,8%, abaixo do mínimo de 10,0%.</li>
+          </ul>
+        </div>
+        <button class="btn btn-sm btn-neutral">Pedir liberação</button>
+      </div>
+
+      <div class="mt-4 grid grid-cols-12 gap-4">
+        <section class="col-span-9 rounded-box border border-base-300 bg-base-100">
+          <div class="grid grid-cols-4 gap-x-4 gap-y-3 p-4">
+            <div class="col-span-2"><label class="mb-1 block text-xs font-medium text-base-content/70">Cliente *</label><label class="input input-sm w-full"><input value="100318 · Mercadinho Bom Preço Ltda" readonly><kbd class="kbd kbd-xs">F4</kbd></label></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Vendedor</label><input class="input input-sm w-full " value="Ana Souza" readonly></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Entrega prevista</label><input class="input input-sm w-full tabular-nums" value="02/12/2026" readonly></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Categoria *</label><select class="select select-sm w-full"><option>Pessoa Jurídica B2B</option><option>Governo</option><option>Pessoa Física B2C</option></select></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Canal *</label><select class="select select-sm w-full"><option>Televendas</option><option>Rota externa</option><option>WhatsApp</option><option>Presencial</option></select></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Nº do pedido do cliente</label><input class="input input-sm w-full " value="OC-55871" readonly></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Compra para</label><select class="select select-sm w-full"><option>Revenda</option><option>Uso e consumo</option></select></div>
+          </div>
+          <div role="tablist" class="tabs tabs-border border-t border-base-300 px-2" data-abas><a role="tab" href="#" data-aba="itens" title="Alt 1" class="tab tab-active font-semibold">Itens</a><a role="tab" href="#" data-aba="pagamento" title="Alt 2" class="tab ">Pagamento</a><a role="tab" href="#" data-aba="entrega" title="Alt 3" class="tab ">Entrega e frete</a><a role="tab" href="#" data-aba="governo" title="Alt 4" class="tab ">Governo</a><a role="tab" href="#" data-aba="margem" title="Alt 5" class="tab ">Margem</a><a role="tab" href="#" data-aba="obs" title="Alt 6" class="tab ">Observações</a><a role="tab" href="#" data-aba="historico" title="Alt 7" class="tab ">Histórico</a></div>
+          <div data-painel="itens">
+          <table class="table table-sm">
+            <thead><tr class="text-base-content/70"><th>Produto</th><th>Embalagem</th><th class="text-right">Qtd</th><th class="text-right">Preço</th><th class="text-right">Desc.</th><th class="text-right">Total</th><th class="text-right" title="Sem impostos">Margem</th><th class="text-right" title="Com o Simples">c/ impostos</th><th>Estoque</th></tr></thead>
+            <tbody class="tabular-nums">
+              <tr class="hover:bg-base-200">
+                <td><span class="text-base-content/70">100512</span> Papel toalha interfolhado</td><td>Fardo 4 pct</td>
+                <td class="text-right">10</td><td class="text-right">89,90</td>
+                <td class="text-right">—</td><td class="text-right">899,00</td>
+                <td class="text-right text-base-content/70">28,2%</td>
+                <td class="text-right ">21,5%</td>
+                <td><span class="badge badge-success badge-sm">Disponível</span></td>
+              </tr>
+              <tr class="hover:bg-base-200">
+                <td><span class="text-base-content/70">100377</span> Detergente neutro 500 ml</td><td>Caixa 24 un</td>
+                <td class="text-right">8</td><td class="text-right">52,80</td>
+                <td class="text-right">5%</td><td class="text-right">401,28</td>
+                <td class="text-right text-base-content/70">23,9%</td>
+                <td class="text-right ">17,2%</td>
+                <td><span class="badge badge-success badge-sm">Disponível</span></td>
+              </tr>
+              <tr class="bg-secondary/10">
+                <td><span class="text-base-content/70">100845</span> Copo descartável 200 ml</td><td>Caixa 2.500 un</td>
+                <td class="text-right">6</td><td class="text-right">129,90</td>
+                <td class="text-right">—</td><td class="text-right">779,40</td>
+                <td class="text-right text-base-content/70">13,5%</td>
+                <td class="text-right font-semibold text-error">6,8%</td>
+                <td><span class="badge badge-warning badge-sm">Parcial</span><div class="mt-0.5 text-xs text-base-content/70">faltam 2</div></td>
+              </tr>
+              <tr class="hover:bg-base-200">
+                <td><span class="text-base-content/70">100219</span> Água sanitária 1 L</td><td>Caixa 12 un</td>
+                <td class="text-right">12</td><td class="text-right">38,40</td>
+                <td class="text-right">5%</td><td class="text-right">437,76</td>
+                <td class="text-right text-base-content/70">26,6%</td>
+                <td class="text-right ">19,9%</td>
+                <td><span class="badge badge-success badge-sm">Disponível</span></td>
+              </tr>
+              <tr class="hover:bg-base-200">
+                <td><span class="text-base-content/70">101032</span> Saco de lixo 100 L preto</td><td>Pacote 100 un</td>
+                <td class="text-right">6</td><td class="text-right">74,50</td>
+                <td class="text-right">—</td><td class="text-right">447,00</td>
+                <td class="text-right text-base-content/70">30,8%</td>
+                <td class="text-right ">24,1%</td>
+                <td><span class="badge badge-error badge-sm">Sem estoque</span></td>
+              </tr>
+              <tr><td colspan="9"><label class="input input-sm w-full">
+                <svg class="size-4 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                <input placeholder="Incluir item: código, código de barras ou descrição"><kbd class="kbd kbd-xs">Insert</kbd><kbd class="kbd kbd-xs">F2</kbd>
+              </label></td></tr>
+            </tbody>
+          </table>
+          </div>
+          <div data-painel="pagamento" hidden class="p-4">
+            <table class="table table-sm">
+              <thead><tr class="text-base-content/70"><th>Forma</th><th>Condição</th><th class="text-right">Valor</th><th>Parcelas</th><th>Situação</th></tr></thead>
+              <tbody class="tabular-nums">
+                <tr><td class="font-medium">Pix (antecipado)</td><td>À vista</td><td class="text-right">1.000,00</td><td>1</td>
+                  <td><span class="badge badge-warning badge-sm">Aguardando pagamento</span> <button class="btn btn-xs btn-secondary">Gerar Pix</button></td></tr>
+                <tr><td class="font-medium">Boleto</td><td>30/60 dias</td><td class="text-right">1.964,44</td><td>2 × 982,22</td>
+                  <td><span class="text-xs text-base-content/70">títulos gerados no faturamento</span></td></tr></tbody>
+              <tfoot><tr><td colspan="2">Distribuído</td><td class="text-right font-semibold">2.964,44</td><td colspan="2">Falta distribuir: R$ 0,00</td></tr></tfoot>
+            </table>
+            <div class="mt-3 flex items-center gap-3 text-sm">
+              <button class="btn btn-sm btn-outline">Incluir forma de pagamento</button>
+              <span class="text-base-content/70">Crédito do cliente disponível: <span class="font-semibold tabular-nums">R$ 120,00</span></span>
+              <button class="btn btn-xs btn-ghost">Usar crédito</button>
+            </div>
+          </div>
+          <div data-painel="entrega" hidden class="grid grid-cols-4 gap-x-4 gap-y-3 p-4">
+            <div class="col-span-4"><label class="mb-1 block text-xs font-medium text-base-content/70">Endereço de entrega</label><div class="join w-full"><select class="select select-sm join-item w-full"><option>Principal · Rua das Mangabeiras, 120 · Centro · Feira de Santana/BA</option><option>Depósito · Av. Getúlio Vargas, 2.300 · Kalilândia · Feira de Santana/BA</option></select><button type="button" class="btn btn-sm join-item" data-abrir="modal-endereco">Novo endereço</button></div></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Tipo de entrega</label><select class="select select-sm w-full"><option selected>Frota própria</option><option>Transportadora</option><option>Terceirizado</option><option>Cliente retira</option></select></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Rota</label><input class="input input-sm w-full " value="Feira de Santana · terça" readonly></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Janela de recebimento</label><input class="input input-sm w-full " value="08:00 às 12:00" readonly></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Modalidade do frete</label><select class="select select-sm w-full"><option selected>Pela forma de entrega</option><option>CIF · por conta da empresa</option><option>FOB · por conta do cliente</option></select></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Cobrar frete do cliente</label><select class="select select-sm w-full"><option>Sim</option><option selected>Não</option></select></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Frete cobrado</label><input class="input input-sm w-full text-right tabular-nums" value="0,00"></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Custo do frete (interno)</label><label class="input input-sm w-full border-dashed bg-base-200" title="Interno: não sai para o cliente"><svg class="size-4 shrink-0 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><input class="text-right tabular-nums" value="" placeholder="Frota própria: estimado pela rota (etapa 4)"></label></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Entrega só com pagamento</label><select class="select select-sm w-full"><option>Não</option><option>Sim</option></select></div>
+            <p class="col-span-4 text-xs text-base-content/70">O frete cobrado soma no total e sai no documento. O custo do frete é interno: não sai no PDF,
+            no e-mail, no WhatsApp nem na impressão. CIF ou FOB só para transportadora e terceirizado.</p>
+          </div>
+          <div data-painel="governo" hidden class="p-4">
+            <p class="text-sm text-base-content/70">Preenchida nos pedidos para órgãos públicos: órgão, processo, modalidade, dispensa, nota de
+            empenho, valor empenhado, frete e outras despesas. A nota de empenho e o contrato saem nos campos próprios da nota.</p>
+            <div class="mt-3 grid grid-cols-3 gap-4 opacity-60">
+              <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Órgão</label><input class="input input-sm w-full " value="" readonly></div><div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Processo</label><input class="input input-sm w-full " value="" readonly></div><div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Nota de empenho</label><input class="input input-sm w-full " value="" readonly></div>
+            </div>
+          </div>
+          <div data-painel="margem" hidden class="p-4">
+            <p class="mb-2 text-xs text-base-content/70">Só para quem tem "vê margem" (o custo, só com "vê custo"). Simples de novembro de 2026:
+            6,72% · comissão 3,00% · taxa das formas 0,66% do valor.</p>
+            <div class="overflow-x-auto"><table class="table table-xs">
+              <thead><tr class="text-base-content/70 [&>th]:whitespace-normal [&>th]:align-bottom"><th>Produto</th><th class="text-right">Preço líquido</th><th class="text-right">Custo</th>
+                <th class="text-right">Comissão e taxas</th><th class="text-right">Margem sem impostos</th><th class="text-right">Simples</th>
+                <th class="text-right">Margem com impostos (Simples)</th></tr></thead>
+              <tbody class="tabular-nums">
+                <tr class=""><td class="max-w-40 truncate" title="Papel toalha interfolhado"><span class="text-base-content/70">100512</span> Papel toalha interfolhado</td>
+                  <td class="text-right">899,00</td><td class="text-right">612,37</td>
+                  <td class="text-right">32,93</td>
+                  <td class="text-right">253,70 <span class="text-base-content/70">· 28,2%</span></td>
+                  <td class="text-right">60,41</td>
+                  <td class="text-right font-semibold ">193,29 · 21,5%</td></tr>
+                <tr class=""><td class="max-w-40 truncate" title="Detergente neutro 500 ml"><span class="text-base-content/70">100377</span> Detergente neutro 500 ml</td>
+                  <td class="text-right">401,28</td><td class="text-right">290,59</td>
+                  <td class="text-right">14,70</td>
+                  <td class="text-right">95,99 <span class="text-base-content/70">· 23,9%</span></td>
+                  <td class="text-right">26,97</td>
+                  <td class="text-right font-semibold ">69,02 · 17,2%</td></tr>
+                <tr class="bg-secondary/10"><td class="max-w-40 truncate" title="Copo descartável 200 ml"><span class="text-base-content/70">100845</span> Copo descartável 200 ml</td>
+                  <td class="text-right">779,40</td><td class="text-right">645,48</td>
+                  <td class="text-right">28,54</td>
+                  <td class="text-right">105,38 <span class="text-base-content/70">· 13,5%</span></td>
+                  <td class="text-right">52,38</td>
+                  <td class="text-right font-semibold text-error">53,00 · 6,8%</td></tr>
+                <tr class=""><td class="max-w-40 truncate" title="Água sanitária 1 L"><span class="text-base-content/70">100219</span> Água sanitária 1 L</td>
+                  <td class="text-right">437,76</td><td class="text-right">305,20</td>
+                  <td class="text-right">16,03</td>
+                  <td class="text-right">116,53 <span class="text-base-content/70">· 26,6%</span></td>
+                  <td class="text-right">29,42</td>
+                  <td class="text-right font-semibold ">87,11 · 19,9%</td></tr>
+                <tr class=""><td class="max-w-40 truncate" title="Saco de lixo 100 L preto"><span class="text-base-content/70">101032</span> Saco de lixo 100 L preto</td>
+                  <td class="text-right">447,00</td><td class="text-right">292,86</td>
+                  <td class="text-right">16,37</td>
+                  <td class="text-right">137,77 <span class="text-base-content/70">· 30,8%</span></td>
+                  <td class="text-right">30,04</td>
+                  <td class="text-right font-semibold ">107,73 · 24,1%</td></tr></tbody>
+              <tfoot class="tabular-nums"><tr class="font-semibold"><td>Pedido</td><td class="text-right">2.964,44</td>
+                <td class="text-right">2.146,50</td><td class="text-right">108,57</td>
+                <td class="text-right">709,37 · 23,9%</td>
+                <td class="text-right">199,22</td><td class="text-right">510,15 · 17,2%</td></tr></tfoot>
+            </table></div>
+            <p class="mt-2 text-xs text-base-content/70">Margem mínima pela cascata (produto → grupo filho → grupo pai): 10,0% em todos os itens; a conferência usa a margem com o Simples. Linha destacada: abaixo da mínima.
+            O frete entra só na margem do pedido inteiro; aqui não há frete cobrado nem custo informado (a partir da etapa 4, sem custo
+            informado, entra o frete estimado pela rota).</p>
+          </div>
+          <div data-painel="obs" hidden class="grid grid-cols-2 gap-4 p-4">
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Observação (sai na impressão)</label><textarea class="textarea textarea-sm w-full" rows="4">Entregar pela porta lateral.</textarea></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Observação interna</label><textarea class="textarea textarea-sm w-full" rows="4">Cliente pediu prioridade na próxima rota.</textarea></div>
+          </div>
+          <div data-painel="historico" hidden class="p-4 text-sm">
+            <ul class="timeline timeline-vertical timeline-compact">
+              <li><div class="timeline-middle"><span class="block size-2.5 rounded-full bg-primary"></span></div><div class="timeline-end pb-3"><span class="font-medium">09:12</span> Pedido lançado por Ana Souza</div><hr></li>
+              <li><hr><div class="timeline-middle"><span class="block size-2.5 rounded-full bg-primary"></span></div><div class="timeline-end pb-3"><span class="font-medium">09:20</span> Marcador Urgente incluído</div><hr></li>
+              <li><hr><div class="timeline-middle"><span class="block size-2.5 rounded-full bg-warning"></span></div><div class="timeline-end"><span class="font-medium">09:41</span> Enviado para aprovação: bloqueios de crédito e de margem</div></li>
+            </ul>
+          </div>
+        </section>
+
+        <aside class="col-span-3 space-y-4">
+          <div class="rounded-box border border-base-300 bg-base-100 p-4">
+            <h2 class="text-sm font-semibold text-primary">Mercadinho Bom Preço Ltda</h2>
+            <p class="text-xs text-base-content/70">Feira de Santana · rota de terça</p>
+            <div class="mt-3 text-xs">
+              <div class="flex justify-between"><span class="text-base-content/70">Limite de crédito</span><span class="tabular-nums font-medium">R$ 20.000,00</span></div>
+              <progress class="progress progress-primary mt-1 w-full" value="94" max="100"></progress>
+              <div class="flex justify-between"><span class="text-base-content/70">Disponível</span><span class="tabular-nums font-semibold">R$ 1.250,00</span></div>
+            </div>
+            <div class="mt-3 flex items-center justify-between text-xs"><span>3 títulos em aberto</span><span class="badge badge-error badge-sm">1 vencido</span></div><div class="mt-2 flex items-center justify-between text-xs"><span>Sócio em comum com 1 cliente</span><span class="badge badge-info badge-sm">Ver</span></div>
+          </div>
+          <div class="rounded-box border border-base-300 bg-base-100 p-4">
+            <h2 class="text-sm font-semibold text-primary">Últimas compras do item</h2>
+            <p class="text-xs text-base-content/70">Copo descartável 200 ml</p>
+            <ul class="mt-2 space-y-1 text-xs tabular-nums">
+              <li class="flex justify-between"><span>12/11/2026 · 10 cx</span><span>R$ 127,90</span></li>
+              <li class="flex justify-between"><span>28/10/2026 · 8 cx</span><span>R$ 125,50</span></li>
+              <li class="flex justify-between"><span>03/10/2026 · 12 cx</span><span>R$ 124,00</span></li>
+            </ul>
+          </div>
+          <div class="rounded-box border border-base-300 bg-base-100 p-4">
+            <h2 class="text-sm font-semibold text-primary">Pedidos recentes</h2>
+            <ul class="mt-2 space-y-1.5 text-xs tabular-nums">
+              <li class="flex items-center justify-between"><span>100237</span><span class="badge badge-success badge-sm font-medium whitespace-nowrap">Faturado</span></li>
+              <li class="flex items-center justify-between"><span>100219</span><span class="badge badge-success badge-sm font-medium whitespace-nowrap">Faturado</span></li>
+              <li class="flex items-center justify-between"><span>100175</span><span class="badge badge-error badge-sm font-medium whitespace-nowrap">Cancelado</span></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+      <dialog id="modal-endereco" class="modal">
+        <div class="modal-box max-w-2xl">
+          <h3 class="text-lg font-semibold text-primary">Novo endereço de entrega</h3>
+          <p class="mt-1 text-sm text-base-content/70">Grava no cadastro de Mercadinho Bom Preço Ltda e já fica escolhido neste documento.</p>
+          <div class="mt-3 grid grid-cols-4 gap-3">
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">CEP</label><div class="join w-full"><input class="input input-sm join-item w-full" placeholder="00000-000"><button type="button" class="btn btn-sm join-item">Buscar</button></div></div>
+            <div class="col-span-3"><label class="mb-1 block text-xs font-medium text-base-content/70">Logradouro</label><input class="input input-sm w-full"></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Número</label><input class="input input-sm w-full"></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Complemento</label><input class="input input-sm w-full"></div>
+            <div class="col-span-2"><label class="mb-1 block text-xs font-medium text-base-content/70">Bairro</label><input class="input input-sm w-full"></div>
+            <div class="col-span-2"><label class="mb-1 block text-xs font-medium text-base-content/70">Cidade e UF</label><input class="input input-sm w-full"></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Tipo</label><select class="select select-sm w-full"><option>Entrega</option><option>Entrega e cobrança</option></select></div>
+            <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Janela de recebimento</label><input class="input input-sm w-full" placeholder="08:00 às 12:00"></div>
+          </div>
+          <div class="modal-action"><form method="dialog" class="flex gap-2"><button class="btn btn-sm btn-ghost">Voltar</button>
+            <button class="btn btn-sm btn-primary" data-aviso="No sistema, o endereço seria gravado no cliente.">Gravar endereço</button></form></div>
+        </div>
+        <form method="dialog" class="modal-backdrop"><button>fechar</button></form>
+      </dialog>
+    </main>
+    <footer class="fixed right-0 bottom-0 left-60 z-10 border-t border-base-300 bg-base-100 px-6 py-2.5 group-data-[menu=recolhido]:left-16">
+      <div class="flex items-center gap-6">
+        <dl class="flex items-end gap-6 text-sm tabular-nums"><div><dt class="text-xs text-base-content/70">Itens</dt><dd class="font-medium">5 · 42 volumes</dd></div><div><dt class="text-xs text-base-content/70">Subtotal</dt><dd class="font-medium">R$ 3.008,60</dd></div><div><dt class="text-xs text-base-content/70">Desconto</dt><dd class="font-medium">− R$ 44,16</dd></div><div><dt class="text-xs text-base-content/70">Frete</dt><dd class="font-medium">R$ 0,00</dd></div><div><dt class="text-xs text-base-content/70">Margem</dt><dd class="font-medium">23,9%</dd></div><div><dt class="text-xs text-base-content/70">Com impostos</dt><dd class="font-medium">17,2%</dd></div><div><dt class="text-xs text-base-content/70">Total</dt><dd class="text-xl font-bold text-primary">R$ 2.964,44</dd></div></dl>
+        <div class="flex-1"></div>
+        <button class="btn btn-ghost btn-sm">Cancelar <kbd class="kbd kbd-xs">Esc</kbd></button><button class="btn btn-outline btn-primary btn-sm" data-aviso="Rascunho gravado (no protótipo, nada é gravado).">Gravar <kbd class="kbd kbd-xs">F10</kbd></button><button class="btn btn-primary btn-sm" data-aviso="No sistema, o pedido iria para a fila de liberações.">Aprovar <kbd class="kbd kbd-xs border-white/30 bg-white/10 text-primary-content">F8</kbd></button>
+      </div>
+      <p class="mt-1.5 text-xs text-base-content/70">F2 buscar · F4 histórico do cliente · Insert incluir item · F6 alterar linha · Delete excluir linha · Alt 1 a 7 abas · F9 imprimir · F10 gravar · F8 aprovar · Esc fechar</p>
+    </footer>
+  </div>
+</div>
+<div class="toast toast-start mb-24 ml-60 group-data-[menu=recolhido]:ml-16" id="aviso" hidden>
+  <div class="alert alert-success text-sm"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 10 17 19 7"/></svg><span data-aviso-texto></span></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Recusa push para a main: tudo entra por pull request, e o merge é sempre do dono, no GitHub (dec. 552).
+# Ligado com: git config core.hooksPath .githooks (guia do servidor, passo 0.6).
+while read -r _ref_local _sha_local ref_remoto _sha_remoto; do
+  if [ "$ref_remoto" = "refs/heads/main" ]; then
+    echo "Push para a main recusado: abra um pull request (dec. 552)." >&2
+    exit 1
+  fi
+done
+exit 0

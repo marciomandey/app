@@ -1,0 +1,96 @@
+grupo_codigo;grupo_nome;conta_codigo;conta_nome;natureza_financeira;conta_contabil;conta_contabil_nome;contrapartida_titulo;uso;observacao
+100;RECEITAS VENDAS;1;VENDAS MANDEY;Receita;3.1.1.01.01;Vendas de mercadorias - B2B e balcão;;módulos;conta escolhida no pedido (dec. 328)
+100;RECEITAS VENDAS;2;VENDAS RACCO SALVADOR;Receita;3.1.1.01.01;Vendas de mercadorias - B2B e balcão;;módulos;conta escolhida no pedido (dec. 328)
+100;RECEITAS VENDAS;3;VENDAS RACCO CONQUISTA;Receita;3.1.1.01.01;Vendas de mercadorias - B2B e balcão;;módulos;conta escolhida no pedido (dec. 328)
+100;RECEITAS VENDAS;4;VENDAS LICITAÇÕES;Receita;3.1.1.01.02;Vendas de mercadorias - órgãos públicos;;módulos;conta de receita do pedido gerado de licitação (dec. 342)
+100;RECEITAS VENDAS;6;VENDAS DIVERSAS 03;Receita;3.1.1.01.01;Vendas de mercadorias - B2B e balcão;;módulos;conta escolhida no pedido (dec. 328)
+100;RECEITAS VENDAS;9;VENDAS DIVERSAS 05;Receita;3.1.1.01.01;Vendas de mercadorias - B2B e balcão;;módulos;conta escolhida no pedido (dec. 328)
+110;RECEITAS SITES;11;SITE;Receita;3.1.1.01.03;Vendas de mercadorias - marketplaces e loja virtual;;módulos;vendas em sites e marketplaces pelo hub (etapa 7, dec. 325 e 332)
+110;RECEITAS SITES;12;SITE MERCADO LIVRE;Receita;3.1.1.01.03;Vendas de mercadorias - marketplaces e loja virtual;;módulos;vendas em sites e marketplaces pelo hub (etapa 7, dec. 325 e 332)
+110;RECEITAS SITES;13;SITE SHOPEE;Receita;3.1.1.01.03;Vendas de mercadorias - marketplaces e loja virtual;;módulos;vendas em sites e marketplaces pelo hub (etapa 7, dec. 325 e 332)
+110;RECEITAS SITES;14;SITE AMAZON;Receita;3.1.1.01.03;Vendas de mercadorias - marketplaces e loja virtual;;módulos;vendas em sites e marketplaces pelo hub (etapa 7, dec. 325 e 332)
+120;RECEITAS COM SERVIÇOS;21;SERVIÇOS CONSULTORIA;Receita;3.1.1.02.01;Receita de prestação de serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+120;RECEITAS COM SERVIÇOS;22;SERVIÇOS TECNOLOGIA;Receita;3.1.1.02.01;Receita de prestação de serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+120;RECEITAS COM SERVIÇOS;23;SERVIÇOS SOFTWARES;Receita;3.1.1.02.01;Receita de prestação de serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+120;RECEITAS COM SERVIÇOS;24;SERVIÇOS SEGURANÇA;Receita;3.1.1.02.01;Receita de prestação de serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+120;RECEITAS COM SERVIÇOS;25;SERVIÇOS EVENTOS;Receita;3.1.1.02.01;Receita de prestação de serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+150;RECEITAS FINANCEIRAS;51;APLICAÇÕES FINANCEIRAS;Receita;3.4.2.01.01;Rendimentos de aplicações financeiras;;livre;
+150;RECEITAS FINANCEIRAS;52;JUROS E MULTAS COBRADOS;Receita;3.4.2.01.02;Juros, multas e tarifas recebidos de clientes;;livre;automática: juros e multa recebidos na baixa
+150;RECEITAS FINANCEIRAS;53;DESCONTOS OBTIDOS;Receita;3.4.2.01.03;Descontos financeiros obtidos;;livre;automática: desconto obtido no pagamento
+160;OUTRAS RECEITAS;61;FRETES COBRADOS;Receita;3.1.1.01.05;Fretes cobrados nas vendas;;módulos;automática: frete cobrado no pedido, que compõe a receita bruta (confirmar com o contador)
+160;OUTRAS RECEITAS;62;SOBRAS DE CAIXA;Receita;3.3.9.01.01;Sobras de caixa;;módulos;automática: sobra no fechamento do caixa
+160;OUTRAS RECEITAS;63;SOBRAS DE ESTOQUE;Receita;3.2.1.01.04;(-) Sobras de estoque;;módulos;vem do estoque (inventário e ajustes), não de título
+160;OUTRAS RECEITAS;64;CASHBACKS RACCO;Receita;3.2.1.01.02;(-) Rebates e cashback de fornecedores;;livre;rebate de fornecedor reduz o custo, não é receita
+160;OUTRAS RECEITAS;65;REEMBOLSOS AVARIA;Receita;3.3.9.01.02;Recuperação de avarias e sinistros;;livre;
+200;COMPRA DE MERCADORIAS;200;COMPRA DE MERCADORIAS;Despesa;1.1.3.01.01;Mercadorias para revenda;;módulos;automática: título da entrada de mercadoria, que vai para o estoque e não para o DRE
+210;DESPESAS COM VENDAS;211;IMPOSTOS COM VENDAS;Despesa;3.1.2.01.01;Simples Nacional (DAS);2.1.4.01.01;livre;DAS: dedução da receita bruta
+210;DESPESAS COM VENDAS;212;PREMIAÇÕES;Despesa;3.3.1.01.02;Premiações e incentivos de vendas;;livre;
+210;DESPESAS COM VENDAS;213;TAXA DE CARTÃO;Despesa;3.3.1.04.02;Taxas de cartões (MDR);;livre;automática: taxa dos recebíveis de cartão (etapa 3)
+210;DESPESAS COM VENDAS;214;OUTRAS TAXAS CARTÃO;Despesa;3.3.1.04.03;Aluguel de maquininhas e outras tarifas de cartão;;livre;
+210;DESPESAS COM VENDAS;215;FRETES COM VENDAS;Despesa;3.3.3.02.01;Fretes sobre vendas;;livre;
+210;DESPESAS COM VENDAS;216;EMBALAGENS DE VENDAS;Despesa;3.3.1.04.04;Embalagens e materiais de expedição;;livre;
+210;DESPESAS COM VENDAS;217;RACCO REMESSA;Despesa;3.3.3.02.01;Fretes sobre vendas;;livre;
+210;DESPESAS COM VENDAS;218;DEVOLUÇÕES DE VENDAS;Despesa;3.1.2.02.01;Devoluções de vendas;;módulos;vem das devoluções (etapa 4), não de título
+210;DESPESAS COM VENDAS;219;PERDAS DE ESTOQUE;Despesa;3.2.1.01.03;Perdas e quebras de estoque;;módulos;vem do estoque (avarias, inventário), não de título
+210;DESPESAS COM VENDAS;220;FALTA DE CAIXAS;Despesa;3.3.9.02.01;Faltas de caixa;;módulos;automática: falta no fechamento do caixa
+220;DESPESAS COM SITES;221;IMPOSTOS COM SITES;Despesa;3.1.2.01.01;Simples Nacional (DAS);2.1.4.01.01;livre;DAS das vendas em sites e marketplaces: dedução da receita bruta
+220;DESPESAS COM SITES;222;TAXAS SITES;Despesa;3.3.1.03.01;Comissões e tarifas de marketplaces;;livre;vendas em sites e marketplaces, integração por API (dec. 325)
+220;DESPESAS COM SITES;223;ANÚNCIOS SITES;Despesa;3.3.1.03.02;Anúncios em marketplaces;;livre;vendas em sites e marketplaces, integração por API (dec. 325)
+220;DESPESAS COM SITES;224;FULL SITES;Despesa;3.3.1.03.03;Fulfillment e armazenagem;;livre;vendas em sites e marketplaces, integração por API (dec. 325)
+220;DESPESAS COM SITES;225;FRETES SITES;Despesa;3.3.1.03.04;Fretes de vendas em marketplaces;;livre;vendas em sites e marketplaces, integração por API (dec. 325)
+220;DESPESAS COM SITES;226;EMBALAGENS SITES;Despesa;3.3.1.04.04;Embalagens e materiais de expedição;;livre;vendas em sites e marketplaces, integração por API (dec. 325)
+220;DESPESAS COM SITES;227;DEVOLUÇÕES SITES;Despesa;3.1.2.02.01;Devoluções de vendas;;módulos;devolução de venda nos marketplaces (etapa 4)
+220;DESPESAS COM SITES;228;OUTRAS TAXAS SITES;Despesa;3.3.1.03.01;Comissões e tarifas de marketplaces;;livre;vendas em sites e marketplaces, integração por API (dec. 325)
+230;DESPESAS COM SERVIÇOS;231;IMPOSTOS COM SERVIÇOS;Despesa;3.1.2.01.01;Simples Nacional (DAS);2.1.4.01.01;livre;DAS dos serviços: dedução da receita bruta
+230;DESPESAS COM SERVIÇOS;232;ALIMENTAÇÃO COM SERVIÇOS;Despesa;3.2.2.01.03;Alimentação e deslocamentos nos serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+230;DESPESAS COM SERVIÇOS;233;DESLOCAMENTOS COM SERVIÇOS;Despesa;3.2.2.01.03;Alimentação e deslocamentos nos serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+230;DESPESAS COM SERVIÇOS;234;PRODUTOS PARA SERVIÇOS;Despesa;3.2.2.01.01;Materiais aplicados nos serviços;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+230;DESPESAS COM SERVIÇOS;235;SERVIÇOS VENDA DIRETA;Despesa;3.2.2.01.02;Serviços de terceiros aplicados;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+230;DESPESAS COM SERVIÇOS;236;SERVIÇOS EM CONTRATO;Despesa;3.2.2.01.02;Serviços de terceiros aplicados;;livre;só lançamento financeiro, sem NFS-e (dec. 326)
+240;DESPESAS COM RH;241;SALÁRIOS E FÉRIAS;Despesa;3.3.2.01.01;Salários e ordenados;2.1.1.01.01;livre;
+240;DESPESAS COM RH;242;TRANSPORTES;Despesa;3.3.2.01.06;Vale-transporte;;livre;
+240;DESPESAS COM RH;243;ALIMENTAÇÃO;Despesa;3.3.2.01.07;Alimentação do trabalhador;;livre;
+240;DESPESAS COM RH;244;ENCARGOS INSS E FGTS;Despesa;3.3.2.01.04;Encargos sociais (INSS e FGTS);2.1.1.02.01;livre;
+240;DESPESAS COM RH;245;RESCISÕES;Despesa;3.3.2.01.03;Rescisões e indenizações trabalhistas;2.1.1.01.03;livre;
+240;DESPESAS COM RH;246;PRÓ-LABORE;Despesa;3.3.2.01.05;Pró-labore;2.1.1.01.02;livre;
+240;DESPESAS COM RH;247;FARDAMENTOS;Despesa;3.3.2.01.09;Uniformes e EPIs;;livre;
+240;DESPESAS COM RH;248;OUTRAS TAXAS;Despesa;3.3.2.01.10;Outras despesas com pessoal;;livre;
+240;DESPESAS COM RH;249;OUTROS BENEFÍCIOS;Despesa;3.3.2.01.08;Assistência médica e outros benefícios;;livre;
+250;DESPESAS FIXAS;251;ALUGUEL E TAXAS;Despesa;3.3.2.02.01;Aluguéis, condomínios e arrendamentos;;livre;
+250;DESPESAS FIXAS;252;ENERGIA;Despesa;3.3.2.02.02;Energia elétrica;;livre;
+250;DESPESAS FIXAS;253;ÁGUA;Despesa;3.3.2.02.03;Água e esgoto;;livre;
+250;DESPESAS FIXAS;254;TELEFONIA;Despesa;3.3.2.02.04;Telefonia;;livre;
+250;DESPESAS FIXAS;255;INTERNET;Despesa;3.3.2.02.05;Internet e comunicação de dados;;livre;
+250;DESPESAS FIXAS;256;CONTABILIDADE;Despesa;3.3.2.02.06;Honorários contábeis;;livre;
+250;DESPESAS FIXAS;257;SISTEMAS;Despesa;3.3.2.02.08;Sistemas, softwares e assinaturas;;livre;
+250;DESPESAS FIXAS;258;TAXAS DE LICENÇA;Despesa;3.3.2.03.01;Taxas, licenças e alvarás;2.1.4.01.07;livre;
+250;DESPESAS FIXAS;259;SEGUROS LOJA;Despesa;3.3.2.02.11;Seguros (imóveis e estoques);;livre;
+260;DESPESAS FINANCEIRAS;261;BANCOS;Despesa;3.4.1.01.01;Tarifas bancárias e de cobrança;;livre;tarifas bancárias
+260;DESPESAS FINANCEIRAS;262;JUROS PAGOS;Despesa;3.4.1.01.02;Juros e multas por atraso pagos;;livre;automática: juros e multa pagos na baixa
+260;DESPESAS FINANCEIRAS;263;DESCONTOS CONCEDIDOS;Despesa;3.4.1.01.03;Descontos financeiros concedidos;;livre;automática: desconto concedido no recebimento
+270;DESPESAS COM MARKETING;271;MÍDIAS DIGITAIS;Despesa;3.3.1.02.02;Marketing digital e anúncios;;livre;
+270;DESPESAS COM MARKETING;272;PUBLICIDADE;Despesa;3.3.1.02.01;Publicidade e propaganda;;livre;
+270;DESPESAS COM MARKETING;273;ANÚNCIOS;Despesa;3.3.1.02.02;Marketing digital e anúncios;;livre;
+270;DESPESAS COM MARKETING;274;BRINDES;Despesa;3.3.1.02.03;Brindes;;livre;
+270;DESPESAS COM MARKETING;275;PATROCÍNIO;Despesa;3.3.1.02.04;Patrocínios;;livre;
+280;DESPESAS COM VEÍCULOS;281;IPVA E TAXAS;Despesa;3.3.3.01.04;IPVA, licenciamento e taxas de veículos;2.1.4.01.07;livre;frota de entrega
+280;DESPESAS COM VEÍCULOS;282;MULTAS;Despesa;3.3.3.01.05;Multas de trânsito;;livre;frota de entrega
+280;DESPESAS COM VEÍCULOS;283;SEGUROS VEÍCULOS;Despesa;3.3.3.01.03;Seguros de veículos;;livre;frota de entrega
+280;DESPESAS COM VEÍCULOS;284;COMBUSTÍVEL;Despesa;3.3.3.01.01;Combustíveis e lubrificantes;;livre;frota de entrega
+280;DESPESAS COM VEÍCULOS;285;PEDÁGIOS;Despesa;3.3.3.01.06;Pedágios e estacionamentos;;livre;frota de entrega
+280;DESPESAS COM VEÍCULOS;286;ESTACIONAMENTOS;Despesa;3.3.3.01.06;Pedágios e estacionamentos;;livre;frota de entrega
+280;DESPESAS COM VEÍCULOS;287;LAVAGEM;Despesa;3.3.3.01.02;Manutenção, peças, pneus e lavagem;;livre;frota de entrega
+280;DESPESAS COM VEÍCULOS;288;OFICINA;Despesa;3.3.3.01.02;Manutenção, peças, pneus e lavagem;;livre;frota de entrega
+300;DESPESAS VARIÁVEIS;301;USO E CONSUMO;Despesa;3.3.2.02.09;Material de uso e consumo;;livre;
+300;DESPESAS VARIÁVEIS;302;MANUTENÇÃO;Despesa;3.3.2.02.10;Manutenção e conservação;;livre;
+300;DESPESAS VARIÁVEIS;303;PATRIMONIAL;Despesa;1.2.3.01.08;Imobilizado a classificar;;livre;compra de bens vai para o imobilizado
+300;DESPESAS VARIÁVEIS;304;TRANSLADOS;Despesa;3.3.2.02.12;Viagens, estadias e deslocamentos;;livre;
+300;DESPESAS VARIÁVEIS;305;CURSOS E MENTORIAS;Despesa;3.3.2.02.13;Cursos e treinamentos;;livre;
+300;DESPESAS VARIÁVEIS;306;EVENTOS NETWORKING;Despesa;3.3.2.02.14;Associações, entidades de classe e eventos;;livre;
+300;DESPESAS VARIÁVEIS;307;VIAGENS;Despesa;3.3.2.02.12;Viagens, estadias e deslocamentos;;livre;
+400;DESPESAS SÓCIOS;401;DESPESAS RETIRADAS MÁRCIO;Despesa;2.3.3.01.03;(-) Lucros distribuídos antecipadamente;2.1.5.01.01;livre;retirada do sócio: distribuição de lucros, fora do DRE (dec. 337)
+400;DESPESAS SÓCIOS;402;DESPESAS RETIRADAS DANIELE;Despesa;2.3.3.01.03;(-) Lucros distribuídos antecipadamente;2.1.5.01.01;livre;retirada do sócio: distribuição de lucros, fora do DRE (dec. 337)
+600;TRANSITÓRIAS RECEITAS;601;EMPRÉSTIMOS OBTIDOS;Receita;2.1.3.01.01;Empréstimos bancários;2.1.3.01.01;livre;principal do empréstimo (juros em 262), com conta e contrapartida iguais: as parcelas não geram lançamento e a baixa abate o empréstimo (etapa 3)
+700;TRANSITÓRIAS DESPESAS;701;EMPRÉSTIMOS OFERTADOS;Despesa;1.1.2.02.06;Empréstimos concedidos;1.1.2.02.06;livre;principal do empréstimo (juros em 52), com conta e contrapartida iguais: as parcelas não geram lançamento e a baixa abate o empréstimo (etapa 3)
+900;SALDO DE IMPLANTAÇÃO;901;SALDO ITC RECEITAS;Receita;2.3.9.01.01;Saldo de implantação;;módulos;automática: títulos a receber importados na implantação
+900;SALDO DE IMPLANTAÇÃO;902;SALDO ITC DESPESAS;Despesa;2.3.9.01.01;Saldo de implantação;;módulos;automática: títulos a pagar importados na implantação

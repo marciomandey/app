@@ -1,0 +1,292 @@
+codigo;nome;tipo;nivel;natureza;saldo_normal;linha_dre;exige_pessoa;conta_sistema;etapa;ativa;observacao
+1;ATIVO;Sintética;1;Ativo;Devedor;;Não;;;Sim;
+1.1;ATIVO CIRCULANTE;Sintética;2;Ativo;Devedor;;Não;;;Sim;
+1.1.1;DISPONIBILIDADES;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.1.1.01;CAIXA;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.1.01.01;Caixa geral (tesouraria);Analítica;5;Ativo;Devedor;;Não;;1;Sim;Conta financeira do tipo Caixa
+1.1.1.01.02;Caixa do balcão;Analítica;5;Ativo;Devedor;;Não;;1;Sim;Fechamento do caixa do balcão
+1.1.1.02;BANCOS CONTA MOVIMENTO;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.1.02.01;Banco Inter;Analítica;5;Ativo;Devedor;;Não;;1;Sim;"Uma analítica por banco, criada na implantação (tarefa 1.24); na conta compartilhada, a mesma em todas as empresas"
+1.1.1.03;APLICAÇÕES DE LIQUIDEZ IMEDIATA;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.1.03.01;Aplicações financeiras de liquidez imediata;Analítica;5;Ativo;Devedor;;Não;;1;Sim;CDB com liquidez diária, fundos DI
+1.1.2;CRÉDITOS;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.1.2.01;CLIENTES;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.2.01.01;Clientes - vendas a prazo;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_clientes;1;Sim;Títulos a receber das vendas
+1.1.2.01.02;Cheques a receber;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_cheques_receber;4;Sim;Custódia de cheques
+1.1.2.01.03;Cheques devolvidos;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_cheques_devolvidos;4;Sim;
+1.1.2.01.04;Cartões a receber (operadoras);Analítica;5;Ativo;Devedor;;Sim;conta_contabil_cartoes_receber;3;Sim;Razão por operadora (Inter Granito, Cielo)
+1.1.2.01.05;Marketplaces a receber (repasses);Analítica;5;Ativo;Devedor;;Sim;conta_contabil_marketplaces_receber;7;Sim;
+1.1.2.01.09;(-) Perdas estimadas com créditos de liquidação duvidosa;Analítica;5;Ativo;Credor;;Não;;manual;Sim;PECLD, lançada pelo contador
+1.1.2.02;OUTROS CRÉDITOS;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.2.02.01;Outras contas a receber;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_contas_receber;1;Sim;Títulos manuais a receber, inclusive faltas cobradas de funcionários
+1.1.2.02.02;Adiantamentos a fornecedores;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_adiantamento_fornecedores;3;Sim;Adiantamento e pedido de compra pago antes
+1.1.2.02.03;Créditos com fornecedores (devoluções de compra);Analítica;5;Ativo;Devedor;;Sim;conta_contabil_creditos_fornecedores;4;Sim;
+1.1.2.02.04;Adiantamentos a funcionários (vales);Analítica;5;Ativo;Devedor;;Sim;conta_contabil_vales_funcionarios;3;Sim;
+1.1.2.02.05;Adiantamentos de viagem;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_adiantamento_viagem;4;Sim;Motoristas e terceirizados, acertado no retorno da viagem
+1.1.2.02.06;Empréstimos concedidos;Analítica;5;Ativo;Devedor;;Sim;;3;Sim;Categoria 701
+1.1.2.02.07;Créditos com empresas ligadas;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_creditos_empresas_ligadas;1;Sim;Vendas, empréstimos e crédito do cliente usado em outra empresa de CNPJ diferente (dec. 374). Não usada no rateio nem na conta compartilhada (dec. 348)
+1.1.2.02.08;Conta corrente entre matriz e filiais;Analítica;5;Ativo;Devedor;;Sim;conta_contabil_matriz_filiais;1;Sim;Mesma raiz de CNPJ (dec. 335): transferência de estoque e crédito do cliente usado entre matriz e filial (dec. 374). Zera na consolidação do CNPJ
+1.1.2.03;TRIBUTOS A RECUPERAR;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.2.03.01;IBS a recuperar;Analítica;5;Ativo;Devedor;;Não;conta_contabil_ibs_recuperar;5;Não;Só se a empresa recolher IBS e CBS fora do DAS (hoje no DAS, dec. 300)
+1.1.2.03.02;CBS a recuperar;Analítica;5;Ativo;Devedor;;Não;conta_contabil_cbs_recuperar;5;Não;Idem
+1.1.2.03.03;ICMS a recuperar;Analítica;5;Ativo;Devedor;;Não;;;Não;Outros regimes (lucro presumido ou real)
+1.1.3;ESTOQUES;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.1.3.01;MERCADORIAS;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.3.01.01;Mercadorias para revenda;Analítica;5;Ativo;Devedor;;Não;conta_contabil_estoque;1;Sim;Saldo × custo médio, conferido todo dia
+1.1.3.01.02;Mercadorias em poder de terceiros;Analítica;5;Ativo;Devedor;;Não;conta_contabil_estoque_terceiros;7;Sim;Full dos marketplaces
+1.1.3.01.09;(-) Perdas estimadas no estoque;Analítica;5;Ativo;Credor;;Não;;manual;Sim;Ajuste ao valor realizável líquido (vencidos, avariados)
+1.1.4;DESPESAS PAGAS ANTECIPADAMENTE;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.1.4.01;DESPESAS ANTECIPADAS;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.1.4.01.01;Seguros a apropriar;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.1.4.01.02;Outras despesas antecipadas;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2;ATIVO NÃO CIRCULANTE;Sintética;2;Ativo;Devedor;;Não;;;Sim;
+1.2.1;REALIZÁVEL A LONGO PRAZO;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.2.1.01;CRÉDITOS DE LONGO PRAZO;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.2.1.01.01;Créditos com empresas ligadas - longo prazo;Analítica;5;Ativo;Devedor;;Sim;;manual;Sim;
+1.2.1.01.02;Depósitos judiciais;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.1.01.03;Cauções e garantias (licitações e contratos);Analítica;5;Ativo;Devedor;;Sim;;manual;Sim;Garantia de proposta ou de contrato em dinheiro
+1.2.2;INVESTIMENTOS;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.2.2.01;PARTICIPAÇÕES;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.2.2.01.01;Participações em outras sociedades;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.2.01.02;Quotas de cooperativas de crédito;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.3;IMOBILIZADO;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.2.3.01;BENS EM OPERAÇÃO;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.2.3.01.01;Veículos;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;Frota própria
+1.2.3.01.02;Máquinas e equipamentos;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;Empilhadeiras, paleteiras, balanças
+1.2.3.01.03;Móveis e utensílios;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;Inclui estantes e prateleiras
+1.2.3.01.04;Equipamentos de informática;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;Computadores, coletores, tablets, impressoras
+1.2.3.01.05;Instalações;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.3.01.06;Benfeitorias em imóveis de terceiros;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.3.01.07;Imóveis;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.3.01.08;Imobilizado a classificar;Analítica;5;Ativo;Devedor;;Não;;1;Sim;Categoria 303 (compra de bens), até o contador classificar
+1.2.3.02;(-) DEPRECIAÇÃO E AMORTIZAÇÃO ACUMULADAS;Sintética;4;Ativo;Credor;;Não;;;Não;
+1.2.3.02.01;(-) Depreciação acumulada - veículos;Analítica;5;Ativo;Credor;;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+1.2.3.02.02;(-) Depreciação acumulada - máquinas e equipamentos;Analítica;5;Ativo;Credor;;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+1.2.3.02.03;(-) Depreciação acumulada - móveis e utensílios;Analítica;5;Ativo;Credor;;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+1.2.3.02.04;(-) Depreciação acumulada - equipamentos de informática;Analítica;5;Ativo;Credor;;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+1.2.3.02.05;(-) Depreciação acumulada - instalações;Analítica;5;Ativo;Credor;;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+1.2.3.02.06;(-) Amortização acumulada - benfeitorias;Analítica;5;Ativo;Credor;;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+1.2.3.02.07;(-) Depreciação acumulada - imóveis;Analítica;5;Ativo;Credor;;Não;;manual;Não;"Inativa: as empresas não lançam depreciação (dec. 341); terreno não deprecia"
+1.2.4;INTANGÍVEL;Sintética;3;Ativo;Devedor;;Não;;;Sim;
+1.2.4.01;INTANGÍVEIS;Sintética;4;Ativo;Devedor;;Não;;;Sim;
+1.2.4.01.01;Softwares e licenças de uso;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.4.01.02;Marcas e registros;Analítica;5;Ativo;Devedor;;Não;;manual;Sim;
+1.2.4.02;(-) AMORTIZAÇÃO ACUMULADA;Sintética;4;Ativo;Credor;;Não;;;Não;
+1.2.4.02.01;(-) Amortização acumulada - intangíveis;Analítica;5;Ativo;Credor;;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+2;PASSIVO;Sintética;1;Passivo;Credor;;Não;;;Sim;
+2.1;PASSIVO CIRCULANTE;Sintética;2;Passivo;Credor;;Não;;;Sim;
+2.1.1;OBRIGAÇÕES TRABALHISTAS E PREVIDENCIÁRIAS;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.1.1.01;OBRIGAÇÕES COM PESSOAL;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.1.01.01;Salários a pagar;Analítica;5;Passivo;Credor;;Não;;1;Sim;Contrapartida da categoria 241
+2.1.1.01.02;Pró-labore a pagar;Analítica;5;Passivo;Credor;;Não;;1;Sim;Contrapartida da categoria 246
+2.1.1.01.03;Rescisões a pagar;Analítica;5;Passivo;Credor;;Não;;1;Sim;Contrapartida da categoria 245
+2.1.1.01.04;Férias e 13º salário a pagar;Analítica;5;Passivo;Credor;;Não;;manual;Sim;Provisão mensal do contador, com encargos
+2.1.1.02;ENCARGOS SOCIAIS A RECOLHER;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.1.02.01;INSS e FGTS a recolher;Analítica;5;Passivo;Credor;;Não;;1;Sim;Contrapartida da categoria 244
+2.1.2;FORNECEDORES E CONTAS A PAGAR;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.1.2.01;FORNECEDORES;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.2.01.01;Fornecedores de mercadorias;Analítica;5;Passivo;Credor;;Sim;conta_contabil_fornecedores;1;Sim;Títulos das entradas de mercadoria
+2.1.2.02;CONTAS A PAGAR;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.2.02.01;Contas a pagar;Analítica;5;Passivo;Credor;;Sim;conta_contabil_contas_pagar;1;Sim;Títulos manuais a pagar
+2.1.2.02.02;Comissões a pagar;Analítica;5;Passivo;Credor;;Sim;conta_contabil_comissoes_pagar;4;Sim;
+2.1.2.02.03;Cartões de crédito da empresa a pagar;Analítica;5;Passivo;Credor;;Não;;1;Sim;Conta financeira do tipo Cartão
+2.1.2.03;ADIANTAMENTOS E CRÉDITOS DE CLIENTES;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.2.03.01;Adiantamentos de clientes;Analítica;5;Passivo;Credor;;Sim;conta_contabil_adiantamento_clientes;1;Sim;Pagamento recebido antes do faturamento
+2.1.2.03.02;Créditos de clientes;Analítica;5;Passivo;Credor;;Sim;conta_contabil_creditos_clientes;1;Sim;Vale-troco, sobra de antecipado e devoluções (dec. 289)
+2.1.3;EMPRÉSTIMOS E FINANCIAMENTOS;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.1.3.01;EMPRÉSTIMOS E FINANCIAMENTOS;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.3.01.01;Empréstimos bancários;Analítica;5;Passivo;Credor;;Sim;;3;Sim;Categoria 601
+2.1.3.01.02;Financiamentos de veículos e equipamentos;Analítica;5;Passivo;Credor;;Sim;;3;Sim;
+2.1.4;OBRIGAÇÕES FISCAIS;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.1.4.01;TRIBUTOS A RECOLHER;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.4.01.01;Simples Nacional (DAS) a recolher;Analítica;5;Passivo;Credor;;Não;;1;Sim;Contrapartida das categorias 211, 221 e 231
+2.1.4.01.02;ICMS a recolher (antecipação parcial, ST e DIFAL);Analítica;5;Passivo;Credor;;Não;conta_contabil_icms_antecipacao;1;Sim;Diferença de ICMS das compras de outros estados: DAE lançado com a nota e rateado no custo (dec. 340)
+2.1.4.01.03;IBS a recolher;Analítica;5;Passivo;Credor;;Não;conta_contabil_ibs_recolher;5;Não;Só se a empresa recolher IBS e CBS fora do DAS (dec. 300)
+2.1.4.01.04;CBS a recolher;Analítica;5;Passivo;Credor;;Não;conta_contabil_cbs_recolher;5;Não;Idem
+2.1.4.01.05;IRRF a recolher;Analítica;5;Passivo;Credor;;Não;;1;Sim;Folha, pró-labore, serviços de terceiros e lucros, se houver retenção
+2.1.4.01.06;Tributos retidos de terceiros a recolher;Analítica;5;Passivo;Credor;;Não;;manual;Sim;ISS, INSS e outros retidos na fonte
+2.1.4.01.07;Outros tributos e taxas a recolher;Analítica;5;Passivo;Credor;;Não;;1;Sim;Contrapartida das categorias 258 e 281
+2.1.4.01.08;ICMS a recolher (apuração normal);Analítica;5;Passivo;Credor;;Não;;;Não;Outros regimes
+2.1.4.01.09;IRPJ e CSLL a recolher;Analítica;5;Passivo;Credor;;Não;;;Não;Outros regimes
+2.1.4.02;PARCELAMENTOS DE TRIBUTOS;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.4.02.01;Parcelamento do Simples Nacional;Analítica;5;Passivo;Credor;;Não;;manual;Sim;
+2.1.4.02.02;Outros parcelamentos de tributos;Analítica;5;Passivo;Credor;;Não;;manual;Sim;
+2.1.5;OUTRAS OBRIGAÇÕES;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.1.5.01;SÓCIOS E EMPRESAS LIGADAS;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.1.5.01.01;Lucros a pagar aos sócios;Analítica;5;Passivo;Credor;;Sim;;1;Sim;Contrapartida das categorias 401 e 402
+2.1.5.01.02;Empréstimos de sócios;Analítica;5;Passivo;Credor;;Sim;;manual;Sim;
+2.1.5.01.03;Débitos com empresas ligadas;Analítica;5;Passivo;Credor;;Sim;conta_contabil_debitos_empresas_ligadas;1;Sim;Compras, empréstimos e crédito do cliente usado em outra empresa de CNPJ diferente (dec. 374). Não usada no rateio nem na conta compartilhada (dec. 348)
+2.2;PASSIVO NÃO CIRCULANTE;Sintética;2;Passivo;Credor;;Não;;;Sim;
+2.2.1;EMPRÉSTIMOS E FINANCIAMENTOS DE LONGO PRAZO;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.2.1.01;EMPRÉSTIMOS E FINANCIAMENTOS;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.2.1.01.01;Empréstimos bancários - longo prazo;Analítica;5;Passivo;Credor;;Sim;;manual;Sim;Parcelas com vencimento após 12 meses (reclassificação do contador)
+2.2.1.01.02;Financiamentos de veículos e equipamentos - longo prazo;Analítica;5;Passivo;Credor;;Sim;;manual;Sim;
+2.2.2;OBRIGAÇÕES FISCAIS DE LONGO PRAZO;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.2.2.01;PARCELAMENTOS;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.2.2.01.01;Parcelamentos de tributos - longo prazo;Analítica;5;Passivo;Credor;;Não;;manual;Sim;
+2.2.3;OUTRAS OBRIGAÇÕES DE LONGO PRAZO;Sintética;3;Passivo;Credor;;Não;;;Sim;
+2.2.3.01;SÓCIOS, EMPRESAS LIGADAS E PROVISÕES;Sintética;4;Passivo;Credor;;Não;;;Sim;
+2.2.3.01.01;Débitos com empresas ligadas - longo prazo;Analítica;5;Passivo;Credor;;Sim;;manual;Sim;
+2.2.3.01.02;Empréstimos de sócios - longo prazo;Analítica;5;Passivo;Credor;;Sim;;manual;Sim;
+2.2.3.01.03;Provisões para contingências;Analítica;5;Passivo;Credor;;Não;;manual;Sim;Trabalhistas, cíveis e fiscais
+2.3;PATRIMÔNIO LÍQUIDO;Sintética;2;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.1;CAPITAL SOCIAL;Sintética;3;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.1.01;CAPITAL SOCIAL;Sintética;4;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.1.01.01;Capital social subscrito;Analítica;5;Patrimônio líquido;Credor;;Não;;manual;Sim;
+2.3.1.01.02;(-) Capital social a integralizar;Analítica;5;Patrimônio líquido;Devedor;;Não;;manual;Sim;
+2.3.1.01.03;Adiantamentos para futuro aumento de capital;Analítica;5;Patrimônio líquido;Credor;;Não;;manual;Sim;
+2.3.2;RESERVAS;Sintética;3;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.2.01;RESERVAS DE LUCROS;Sintética;4;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.2.01.01;Reserva legal;Analítica;5;Patrimônio líquido;Credor;;Não;;manual;Sim;Se prevista no contrato social
+2.3.2.01.02;Reservas de lucros retidos;Analítica;5;Patrimônio líquido;Credor;;Não;;manual;Sim;
+2.3.3;LUCROS OU PREJUÍZOS ACUMULADOS;Sintética;3;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.3.01;RESULTADOS ACUMULADOS;Sintética;4;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.3.01.01;Lucros acumulados;Analítica;5;Patrimônio líquido;Credor;;Não;conta_contabil_lucros_acumulados;9;Sim;Recebe o resultado no encerramento do exercício
+2.3.3.01.02;(-) Prejuízos acumulados;Analítica;5;Patrimônio líquido;Devedor;;Não;;9;Sim;
+2.3.3.01.03;(-) Lucros distribuídos antecipadamente;Analítica;5;Patrimônio líquido;Devedor;;Sim;;1;Sim;Retiradas dos sócios, categorias 401 e 402 (dec. 337)
+2.3.9;CONTA TRANSITÓRIA DE IMPLANTAÇÃO;Sintética;3;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.9.01;SALDO DE IMPLANTAÇÃO;Sintética;4;Patrimônio líquido;Credor;;Não;;;Sim;
+2.3.9.01.01;Saldo de implantação;Analítica;5;Patrimônio líquido;Credor;;Não;conta_contabil_saldo_implantacao;1;Sim;Contrapartida da abertura. Zera com o balanço de abertura do contador
+3;RESULTADO;Sintética;1;Resultado;;;Não;;;Sim;
+3.1;RECEITAS;Sintética;2;Receita;Credor;;Não;;;Sim;
+3.1.1;RECEITA BRUTA;Sintética;3;Receita;Credor;;Não;;;Sim;
+3.1.1.01;VENDAS DE MERCADORIAS;Sintética;4;Receita;Credor;;Não;;;Sim;
+3.1.1.01.01;Vendas de mercadorias - B2B e balcão;Analítica;5;Receita;Credor;Receita bruta;Não;;1;Sim;Categorias 1 a 9 (conta de receita do pedido, dec. 328)
+3.1.1.01.02;Vendas de mercadorias - órgãos públicos;Analítica;5;Receita;Credor;Receita bruta;Não;;1;Sim;Categoria 4, Vendas licitações (dec. 342)
+3.1.1.01.03;Vendas de mercadorias - marketplaces e loja virtual;Analítica;5;Receita;Credor;Receita bruta;Não;;7;Sim;Categorias 11 a 14
+3.1.1.01.04;Vendas de mercadorias entre empresas do grupo;Analítica;5;Receita;Credor;Receita bruta;Não;conta_contabil_vendas_entre_empresas;5;Sim;Eliminadas no consolidado
+3.1.1.01.05;Fretes cobrados nas vendas;Analítica;5;Receita;Credor;Receita bruta;Não;;1;Sim;Categoria 61. O frete da nota compõe o valor da venda
+3.1.1.02;PRESTAÇÃO DE SERVIÇOS;Sintética;4;Receita;Credor;;Não;;;Sim;
+3.1.1.02.01;Receita de prestação de serviços;Analítica;5;Receita;Credor;Receita bruta;Não;;1;Sim;Categorias 21 a 25 (NFS-e fora do ERP, dec. 326)
+3.1.2;DEDUÇÕES DA RECEITA BRUTA;Sintética;3;Receita;Devedor;;Não;;;Sim;
+3.1.2.01;TRIBUTOS SOBRE A RECEITA;Sintética;4;Receita;Devedor;;Não;;;Sim;
+3.1.2.01.01;Simples Nacional (DAS);Analítica;5;Receita;Devedor;Deduções da receita;Não;;1;Sim;Categorias 211, 221 e 231
+3.1.2.01.02;ICMS sobre vendas;Analítica;5;Receita;Devedor;Deduções da receita;Não;;;Não;Outros regimes
+3.1.2.02;DEVOLUÇÕES E DESCONTOS;Sintética;4;Receita;Devedor;;Não;;;Sim;
+3.1.2.02.01;Devoluções de vendas;Analítica;5;Receita;Devedor;Deduções da receita;Não;conta_contabil_devolucoes_vendas;4;Sim;Categorias 218 e 227. O cancelamento estorna a venda
+3.1.2.02.02;Descontos incondicionais concedidos;Analítica;5;Receita;Devedor;Deduções da receita;Não;;5;Sim;Desconto destacado na nota
+3.2;CUSTOS;Sintética;2;Despesa;Devedor;;Não;;;Sim;
+3.2.1;CUSTO DAS MERCADORIAS VENDIDAS;Sintética;3;Despesa;Devedor;;Não;;;Sim;
+3.2.1.01;CUSTO DAS MERCADORIAS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.2.1.01.01;Custo das mercadorias vendidas;Analítica;5;Despesa;Devedor;Custos das vendas;Não;conta_contabil_cmv;1;Sim;Custo do dia gravado em cada item faturado
+3.2.1.01.02;(-) Rebates e cashback de fornecedores;Analítica;5;Despesa;Credor;Custos das vendas;Não;;1;Sim;Categoria 64
+3.2.1.01.03;Perdas e quebras de estoque;Analítica;5;Despesa;Devedor;Custos das vendas;Não;conta_contabil_perdas_estoque;1;Sim;Ajustes, inventário e descarte de avarias (categoria 219)
+3.2.1.01.04;(-) Sobras de estoque;Analítica;5;Despesa;Credor;Custos das vendas;Não;conta_contabil_sobras_estoque;1;Sim;Ajustes e inventário (categoria 63)
+3.2.2;CUSTO DOS SERVIÇOS PRESTADOS;Sintética;3;Despesa;Devedor;;Não;;;Sim;
+3.2.2.01;CUSTO DOS SERVIÇOS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.2.2.01.01;Materiais aplicados nos serviços;Analítica;5;Despesa;Devedor;Custos das vendas;Não;;1;Sim;Categoria 234
+3.2.2.01.02;Serviços de terceiros aplicados;Analítica;5;Despesa;Devedor;Custos das vendas;Não;;1;Sim;Categorias 235 e 236
+3.2.2.01.03;Alimentação e deslocamentos nos serviços;Analítica;5;Despesa;Devedor;Custos das vendas;Não;;1;Sim;Categorias 232 e 233
+3.3;DESPESAS OPERACIONAIS;Sintética;2;Resultado;;;Não;;;Sim;
+3.3.1;DESPESAS COM VENDAS;Sintética;3;Despesa;Devedor;;Não;;;Sim;
+3.3.1.01;COMISSÕES E INCENTIVOS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.1.01.01;Comissões de vendedores e representantes;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;4;Sim;Categoria de comissões, a criar no plano financeiro
+3.3.1.01.02;Premiações e incentivos de vendas;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 212
+3.3.1.02;MARKETING;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.1.02.01;Publicidade e propaganda;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 272
+3.3.1.02.02;Marketing digital e anúncios;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categorias 271 e 273
+3.3.1.02.03;Brindes;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 274
+3.3.1.02.04;Patrocínios;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 275
+3.3.1.03;MARKETPLACES E LOJA VIRTUAL;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.1.03.01;Comissões e tarifas de marketplaces;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categorias 222 e 228
+3.3.1.03.02;Anúncios em marketplaces;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 223
+3.3.1.03.03;Fulfillment e armazenagem;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 224
+3.3.1.03.04;Fretes de vendas em marketplaces;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 225
+3.3.1.04;OUTRAS DESPESAS COM VENDAS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.1.04.01;Bonificações concedidas;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;conta_contabil_bonificacoes;1;Sim;Custo dos itens bonificados no pedido
+3.3.1.04.02;Taxas de cartões (MDR);Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 213
+3.3.1.04.03;Aluguel de maquininhas e outras tarifas de cartão;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categoria 214
+3.3.1.04.04;Embalagens e materiais de expedição;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;Categorias 216 e 226
+3.3.1.04.05;Perdas com clientes (PECLD e incobráveis);Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;manual;Sim;
+3.3.1.04.99;Outras despesas com vendas;Analítica;5;Despesa;Devedor;Despesas com vendas;Não;;1;Sim;
+3.3.2;DESPESAS ADMINISTRATIVAS;Sintética;3;Despesa;Devedor;;Não;;;Sim;
+3.3.2.01;DESPESAS COM PESSOAL;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.2.01.01;Salários e ordenados;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 241
+3.3.2.01.02;Férias e 13º salário;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;manual;Sim;Provisões do contador
+3.3.2.01.03;Rescisões e indenizações trabalhistas;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 245
+3.3.2.01.04;Encargos sociais (INSS e FGTS);Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 244. No Anexo I do Simples o INSS patronal está no DAS
+3.3.2.01.05;Pró-labore;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 246
+3.3.2.01.06;Vale-transporte;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 242
+3.3.2.01.07;Alimentação do trabalhador;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 243
+3.3.2.01.08;Assistência médica e outros benefícios;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 249
+3.3.2.01.09;Uniformes e EPIs;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 247
+3.3.2.01.10;Outras despesas com pessoal;Analítica;5;Despesa;Devedor;Despesas com pessoal;Não;;1;Sim;Categoria 248 (exames, sindicato)
+3.3.2.02;DESPESAS GERAIS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.2.02.01;Aluguéis, condomínios e arrendamentos;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 251
+3.3.2.02.02;Energia elétrica;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 252
+3.3.2.02.03;Água e esgoto;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 253
+3.3.2.02.04;Telefonia;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 254
+3.3.2.02.05;Internet e comunicação de dados;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 255
+3.3.2.02.06;Honorários contábeis;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 256
+3.3.2.02.07;Honorários advocatícios e consultorias;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;
+3.3.2.02.08;Sistemas, softwares e assinaturas;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 257
+3.3.2.02.09;Material de uso e consumo;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 301 (expediente, limpeza, copa)
+3.3.2.02.10;Manutenção e conservação;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 302 (imóveis e equipamentos)
+3.3.2.02.11;Seguros (imóveis e estoques);Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 259
+3.3.2.02.12;Viagens, estadias e deslocamentos;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categorias 304 e 307
+3.3.2.02.13;Cursos e treinamentos;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 305
+3.3.2.02.14;Associações, entidades de classe e eventos;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Categoria 306
+3.3.2.02.15;Vigilância e segurança;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;
+3.3.2.02.16;Correios e malotes;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;
+3.3.2.02.17;Serviços de terceiros;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;Pessoas físicas e jurídicas
+3.3.2.02.18;Despesas legais, judiciais e cartoriais;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;
+3.3.2.02.19;Doações;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;
+3.3.2.02.99;Outras despesas administrativas;Analítica;5;Despesa;Devedor;Despesas administrativas;Não;;1;Sim;
+3.3.2.03;DESPESAS TRIBUTÁRIAS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.2.03.01;Taxas, licenças e alvarás;Analítica;5;Despesa;Devedor;Despesas tributárias;Não;;1;Sim;Categoria 258
+3.3.2.03.02;IPTU;Analítica;5;Despesa;Devedor;Despesas tributárias;Não;;1;Sim;
+3.3.2.03.03;ICMS diferencial de alíquota (uso e consumo);Analítica;5;Despesa;Devedor;Despesas tributárias;Não;;1;Sim;Na compra para revenda, a diferença vai para o estoque
+3.3.2.03.04;Multas fiscais;Analítica;5;Despesa;Devedor;Despesas tributárias;Não;;1;Sim;
+3.3.2.03.05;Outros tributos e contribuições;Analítica;5;Despesa;Devedor;Despesas tributárias;Não;;1;Sim;
+3.3.3;DESPESAS COM ENTREGA E FROTA;Sintética;3;Despesa;Devedor;;Não;;;Sim;
+3.3.3.01;FROTA PRÓPRIA;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.3.01.01;Combustíveis e lubrificantes;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Categoria 284
+3.3.3.01.02;Manutenção, peças, pneus e lavagem;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Categorias 287 e 288
+3.3.3.01.03;Seguros de veículos;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Categoria 283
+3.3.3.01.04;IPVA, licenciamento e taxas de veículos;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Categoria 281
+3.3.3.01.05;Multas de trânsito;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Categoria 282
+3.3.3.01.06;Pedágios e estacionamentos;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Categorias 285 e 286
+3.3.3.02;FRETES E DESPESAS DE VIAGEM;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.3.02.01;Fretes sobre vendas;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Categoria 215 (transportadoras e terceirizados)
+3.3.3.02.02;Diárias, ajudantes e carga e descarga;Analítica;5;Despesa;Devedor;Despesas com entrega e frota;Não;;1;Sim;Despesas da viagem (08_logistica)
+3.3.4;DEPRECIAÇÃO E AMORTIZAÇÃO;Sintética;3;Despesa;Devedor;;Não;;;Não;
+3.3.4.01;DEPRECIAÇÃO E AMORTIZAÇÃO;Sintética;4;Despesa;Devedor;;Não;;;Não;
+3.3.4.01.01;Depreciação de veículos;Analítica;5;Despesa;Devedor;Depreciação e amortização;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+3.3.4.01.02;Depreciação de outros bens;Analítica;5;Despesa;Devedor;Depreciação e amortização;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+3.3.4.01.03;Amortização de intangíveis e benfeitorias;Analítica;5;Despesa;Devedor;Depreciação e amortização;Não;;manual;Não;Inativa: as empresas não lançam depreciação (dec. 341)
+3.3.9;OUTRAS RECEITAS E DESPESAS OPERACIONAIS;Sintética;3;Resultado;;;Não;;;Sim;
+3.3.9.01;OUTRAS RECEITAS OPERACIONAIS;Sintética;4;Receita;Credor;;Não;;;Sim;
+3.3.9.01.01;Sobras de caixa;Analítica;5;Receita;Credor;Outras receitas e despesas operacionais;Não;;1;Sim;Categoria 62
+3.3.9.01.02;Recuperação de avarias e sinistros;Analítica;5;Receita;Credor;Outras receitas e despesas operacionais;Não;;1;Sim;Categoria 65
+3.3.9.01.03;Receita de aluguéis;Analítica;5;Receita;Credor;Outras receitas e despesas operacionais;Não;;1;Sim;
+3.3.9.01.04;Ganho na venda de imobilizado;Analítica;5;Receita;Credor;Outras receitas e despesas operacionais;Não;;manual;Sim;
+3.3.9.01.99;Outras receitas operacionais;Analítica;5;Receita;Credor;Outras receitas e despesas operacionais;Não;;1;Sim;
+3.3.9.02;OUTRAS DESPESAS OPERACIONAIS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.3.9.02.01;Faltas de caixa;Analítica;5;Despesa;Devedor;Outras receitas e despesas operacionais;Não;;1;Sim;Categoria 220
+3.3.9.02.02;Perdas por roubo, furto e sinistros;Analítica;5;Despesa;Devedor;Outras receitas e despesas operacionais;Não;;1;Sim;
+3.3.9.02.03;Perda na venda ou baixa de imobilizado;Analítica;5;Despesa;Devedor;Outras receitas e despesas operacionais;Não;;manual;Sim;
+3.3.9.02.99;Outras despesas operacionais;Analítica;5;Despesa;Devedor;Outras receitas e despesas operacionais;Não;;1;Sim;
+3.4;RESULTADO FINANCEIRO;Sintética;2;Resultado;;;Não;;;Sim;
+3.4.1;DESPESAS FINANCEIRAS;Sintética;3;Despesa;Devedor;;Não;;;Sim;
+3.4.1.01;DESPESAS FINANCEIRAS;Sintética;4;Despesa;Devedor;;Não;;;Sim;
+3.4.1.01.01;Tarifas bancárias e de cobrança;Analítica;5;Despesa;Devedor;Despesas financeiras;Não;;1;Sim;Categoria 261
+3.4.1.01.02;Juros e multas por atraso pagos;Analítica;5;Despesa;Devedor;Despesas financeiras;Não;;1;Sim;Categoria 262
+3.4.1.01.03;Descontos financeiros concedidos;Analítica;5;Despesa;Devedor;Despesas financeiras;Não;;1;Sim;Categoria 263 (desconto na baixa)
+3.4.1.01.04;Juros de empréstimos e financiamentos;Analítica;5;Despesa;Devedor;Despesas financeiras;Não;;3;Sim;
+3.4.1.01.05;Encargos de antecipação de recebíveis;Analítica;5;Despesa;Devedor;Despesas financeiras;Não;;3;Sim;
+3.4.1.01.06;IOF;Analítica;5;Despesa;Devedor;Despesas financeiras;Não;;1;Sim;
+3.4.2;RECEITAS FINANCEIRAS;Sintética;3;Receita;Credor;;Não;;;Sim;
+3.4.2.01;RECEITAS FINANCEIRAS;Sintética;4;Receita;Credor;;Não;;;Sim;
+3.4.2.01.01;Rendimentos de aplicações financeiras;Analítica;5;Receita;Credor;Receitas financeiras;Não;;1;Sim;Categoria 51
+3.4.2.01.02;Juros, multas e tarifas recebidos de clientes;Analítica;5;Receita;Credor;Receitas financeiras;Não;;1;Sim;Categoria 52
+3.4.2.01.03;Descontos financeiros obtidos;Analítica;5;Receita;Credor;Receitas financeiras;Não;;1;Sim;Categoria 53
+3.4.2.01.04;Outras receitas financeiras;Analítica;5;Receita;Credor;Receitas financeiras;Não;;1;Sim;
+3.8;TRIBUTOS SOBRE O LUCRO;Sintética;2;Despesa;Devedor;;Não;;;Não;
+3.8.1;IRPJ E CSLL;Sintética;3;Despesa;Devedor;;Não;;;Não;
+3.8.1.01;IRPJ E CSLL;Sintética;4;Despesa;Devedor;;Não;;;Não;
+3.8.1.01.01;IRPJ;Analítica;5;Despesa;Devedor;Tributos sobre o lucro;Não;;;Não;Só fora do Simples
+3.8.1.01.02;CSLL;Analítica;5;Despesa;Devedor;Tributos sobre o lucro;Não;;;Não;Só fora do Simples
+3.9;APURAÇÃO DO RESULTADO;Sintética;2;Resultado;;;Não;;;Sim;
+3.9.1;APURAÇÃO;Sintética;3;Resultado;;;Não;;;Sim;
+3.9.1.01;RESULTADO DO EXERCÍCIO;Sintética;4;Resultado;;;Não;;;Sim;
+3.9.1.01.01;Apuração do resultado do exercício;Analítica;5;Resultado;Devedor ou credor;;Não;conta_contabil_apuracao_resultado;9;Sim;Encerramento anual: zera receitas e despesas

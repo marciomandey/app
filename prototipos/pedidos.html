@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="mandey" data-menu="aberto" class="group">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedidos — App Mandey (protótipo)</title>
+<link rel="icon" href="assets/favicon-32.png">
+<link rel="stylesheet" href="assets/estilo.css">
+<script src="assets/prototipo.js" defer></script>
+</head>
+<body class="bg-base-200 text-base-content font-sans antialiased">
+<div class="flex min-h-screen">
+  <aside class="fixed inset-y-0 left-0 z-20 flex w-60 flex-col bg-primary text-primary-content transition-[width] group-data-[menu=recolhido]:w-16">
+    <div class="flex items-center gap-2 px-4 pt-5 pb-4 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-2">
+      <img src="assets/mandey_logo_branco.png" alt="Mandey" class="h-auto w-40 group-data-[menu=recolhido]:hidden">
+      <img src="assets/mandey_simbolo_branco.png" alt="Mandey" class="hidden h-8 w-auto group-data-[menu=recolhido]:block">
+    </div>
+    <label class="input input-sm mx-3 mb-2 w-auto border-white/20 bg-white/10 text-primary-content group-data-[menu=recolhido]:hidden">
+      <svg class="size-4 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+      <input type="search" class="placeholder:text-primary-content/70" placeholder="Buscar">
+      <kbd class="kbd kbd-xs border-white/20 bg-white/10 text-primary-content">Ctrl K</kbd>
+    </label>
+    <nav class="flex-1 overflow-y-auto px-2 text-sm">
+<a href="index.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Início</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Vendas</p>
+<a href="orcamento.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Orçamentos</span></a>
+<a href="pedidos.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 bg-white/15 font-semibold text-white before:absolute before:inset-y-1 before:left-0 before:w-1 before:rounded-full before:bg-secondary before:content-['']"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.5 11h11L21 7H7"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Pedidos</span></a>
+<a href="liberacoes.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Fila de liberações</span><span class="badge badge-secondary badge-sm ml-auto font-semibold group-data-[menu=recolhido]:hidden">4</span></a>
+<a href="cliente.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.8-3.4 3.2-5 6-5s5.2 1.6 6 5"/><path d="M16 4.5a3 3 0 0 1 0 6M18 15c1.6.6 2.6 2.2 3 5"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Clientes</span></a>
+<a href="relatorio.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Relatórios</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Estoque</p>
+<a href="entrada.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Entrada de mercadoria</span></a>
+<a href="estoque.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16v11H4z"/><path d="M3 5h18v4H3z"/><path d="M10 13h4"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Saldos e Kardex</span></a>
+<a href="produto.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="m4 7 8 4 8-4M12 11v10"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Produtos</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Financeiro</p>
+<a href="titulos.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M8.5 13l3.5 3.5 3.5-3.5"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Contas a receber</span></a>
+<a href="pagar.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 16.5v-9M8.5 11 12 7.5l3.5 3.5"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Contas a pagar</span></a>
+<a href="encontro.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3"/><path d="M20 16H7l3 3"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Encontro de contas</span></a>
+<a href="caixa.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v12H3z"/><path d="M3 11h18"/><path d="M16 15h2"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Caixa</span></a>
+<p class="px-3 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-primary-content/70 group-data-[menu=recolhido]:hidden">Sistema</p>
+<a href="contabilidade.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Contabilidade</span></a>
+<a href="configuracoes.html" class="relative flex items-center gap-3 rounded-md px-3 py-1.5 group-data-[menu=recolhido]:justify-center group-data-[menu=recolhido]:px-0 text-primary-content/90 hover:bg-white/10"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><span class="truncate group-data-[menu=recolhido]:hidden">Configurações</span></a>
+    </nav>
+    <button type="button" data-recolher-menu class="mx-2 mb-2 flex items-center gap-2 rounded-md px-3 py-2 text-xs text-primary-content/80 hover:bg-white/10 group-data-[menu=recolhido]:justify-center" title="Recolher ou abrir o menu">
+      <svg class="size-4 transition-transform group-data-[menu=recolhido]:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="15 6 9 12 15 18"/></svg>
+      <span class="group-data-[menu=recolhido]:hidden">Recolher menu</span>
+    </button>
+    <p class="px-5 pb-3 text-xs text-primary-content/70 group-data-[menu=recolhido]:hidden">Protótipo · dados fictícios</p>
+  </aside>
+
+  <div class="ml-60 flex min-w-0 flex-1 flex-col group-data-[menu=recolhido]:ml-16">
+    <div class="bg-secondary px-6 py-1 text-center text-xs font-semibold text-secondary-content">PROTÓTIPO — telas sem banco de dados, só para validar o layout e o fluxo (tarefa 0.15)</div>
+    <header class="sticky top-0 z-10 flex h-14 items-center gap-4 border-b border-base-300 bg-base-100 px-6">
+      <div class="breadcrumbs text-sm text-base-content/70"><ul><li>Vendas</li><li class="font-medium text-base-content">Pedidos</li></ul></div>
+      <div class="flex-1"></div>
+      <button class="btn btn-ghost btn-sm gap-2 font-medium" title="Trocar de empresa">
+        <span class="size-2.5 rounded-full bg-secondary"></span>Mandey <span class="font-normal text-base-content/70">empresa 1</span>
+        <svg class="size-4 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="indicator">
+        <span class="indicator-item badge badge-secondary badge-xs font-semibold">4</span>
+        <button class="btn btn-ghost btn-sm btn-circle" aria-label="Notificações">
+          <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        </button>
+      </div>
+      <div class="flex items-center gap-2">
+        <div class="avatar avatar-placeholder"><div class="w-8 rounded-full bg-primary text-primary-content"><span class="text-xs font-semibold">AS</span></div></div>
+        <span class="text-sm">Ana Souza</span>
+      </div>
+    </header>
+
+    <main class="flex-1 px-6 pt-5 pb-10">
+      <div class="flex items-center justify-between gap-4">
+        <h1 class="text-2xl font-bold tracking-tight text-primary">Pedidos</h1>
+        <div class="flex gap-2">
+          <button class="btn btn-sm btn-outline">Colunas</button>
+          <button class="btn btn-sm btn-outline">Exportar</button>
+          <a href="pedido.html" class="btn btn-sm btn-primary">Novo pedido <kbd class="kbd kbd-xs border-white/30 bg-white/10 text-primary-content">Insert</kbd></a>
+        </div>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center gap-2 text-sm">
+        <span class="text-xs font-medium text-base-content/70">Filtros salvos:</span>
+        <button class="badge badge-outline badge-primary py-3">Meus pedidos abertos</button>
+        <button class="badge badge-outline py-3">Aguardando aprovação (1)</button>
+        <button class="badge badge-outline py-3">Faturados no mês</button>
+      </div>
+      <section class="mt-3 rounded-box border border-base-300 bg-base-100">
+        <div class="grid grid-cols-6 gap-3 border-b border-base-300 p-4">
+          <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Período</label><select class="select select-sm w-full"><option>Últimos 7 dias</option><option>Este mês</option><option>Mês passado</option></select></div>
+          <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Situação</label><select class="select select-sm w-full"><option>Todas</option><option>Rascunho</option><option>Aguardando aprovação</option><option>Aprovado</option><option>Aguardando estoque</option><option>Faturado</option><option>Cancelado</option></select></div>
+          <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Cliente</label><input class="input input-sm w-full" placeholder="Nome, código ou CNPJ"></div>
+          <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Vendedor</label><select class="select select-sm w-full"><option>Todos</option><option>Ana Souza</option><option>Bruno Reis</option><option>Carlos Lima</option></select></div>
+          <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Categoria e canal</label><select class="select select-sm w-full"><option>Todos</option><option>Pessoa Jurídica B2B</option><option>Governo</option><option>Pessoa Física B2C</option></select></div>
+          <div class=""><label class="mb-1 block text-xs font-medium text-base-content/70">Marcador</label><select class="select select-sm w-full"><option>Todos</option><option>Urgente</option><option>VIP</option><option>Separação especial</option></select></div>
+        </div>
+        <table class="table table-sm">
+          <thead><tr class="text-base-content/70"><th>Número</th><th>Data</th><th>Cliente</th><th>Vendedor</th><th>Categoria · canal</th>
+            <th>Marcador</th><th>Situação</th><th class="text-right">Total</th><th class="text-right">Margem</th></tr></thead>
+          <tbody class="tabular-nums">
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100246</td><td>29/11/2026</td><td>Restaurante Sabor da Terra</td><td>Ana Souza</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">Televendas</div></td>
+                <td><span class="text-base-content/40">—</span></td><td><span class="badge badge-ghost border-base-300 badge-sm font-medium whitespace-nowrap">Rascunho</span></td>
+                <td class="text-right">1.180,00</td><td class="text-right ">18,4%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100245</td><td>29/11/2026</td><td>Mercadinho Bom Preço Ltda</td><td>Ana Souza</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">Televendas</div></td>
+                <td><span class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-base-300 bg-base-100 px-2 py-0.5 text-xs font-medium"><span class="size-2 rounded-full bg-secondary"></span>Urgente</span></td><td><span class="badge badge-warning badge-sm font-medium whitespace-nowrap">Aguardando aprovação</span></td>
+                <td class="text-right">2.964,44</td><td class="text-right ">17,2%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100244</td><td>28/11/2026</td><td>Supermercado Bom Preço</td><td>Carlos Lima</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">Rota externa</div></td>
+                <td><span class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-base-300 bg-base-100 px-2 py-0.5 text-xs font-medium"><span class="size-2 rounded-full bg-primary"></span>VIP</span></td><td><span class="badge badge-info badge-sm font-medium whitespace-nowrap">Aprovado</span></td>
+                <td class="text-right">1.250,00</td><td class="text-right ">19,2%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100243</td><td>28/11/2026</td><td>Hotel Mar Azul</td><td>Ana Souza</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">WhatsApp</div></td>
+                <td><span class="text-base-content/40">—</span></td><td><span class="badge badge-warning badge-sm font-medium whitespace-nowrap">Aguardando estoque</span></td>
+                <td class="text-right">3.410,00</td><td class="text-right ">21,0%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100242</td><td>28/11/2026</td><td>Escola Estadual Modelo</td><td>Bruno Reis</td>
+                <td><div>Governo</div><div class="text-xs text-base-content/70">Dispensa</div></td>
+                <td><span class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-base-300 bg-base-100 px-2 py-0.5 text-xs font-medium"><span class="size-2 rounded-full bg-accent"></span>Separação especial</span></td><td><span class="badge badge-success badge-sm font-medium whitespace-nowrap">Faturado</span></td>
+                <td class="text-right">8.920,00</td><td class="text-right ">15,1%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100241</td><td>27/11/2026</td><td>Padaria Pão Dourado</td><td>Balcão</td>
+                <td><div>Pessoa Física B2C</div><div class="text-xs text-base-content/70">Presencial</div></td>
+                <td><span class="text-base-content/40">—</span></td><td><span class="badge badge-success badge-sm font-medium whitespace-nowrap">Faturado</span></td>
+                <td class="text-right">486,90</td><td class="text-right ">23,7%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100240</td><td>27/11/2026</td><td>Condomínio Jardim das Flores</td><td>Ana Souza</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">Televendas</div></td>
+                <td><span class="text-base-content/40">—</span></td><td><span class="badge badge-success badge-sm font-medium whitespace-nowrap">Faturado</span></td>
+                <td class="text-right">318,40</td><td class="text-right ">20,3%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100239</td><td>27/11/2026</td><td>Loja Central Utilidades</td><td>Carlos Lima</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">Rota externa</div></td>
+                <td><span class="text-base-content/40">—</span></td><td><span class="badge badge-error badge-sm font-medium whitespace-nowrap">Cancelado</span></td>
+                <td class="text-right">655,30</td><td class="text-right ">17,8%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100238</td><td>26/11/2026</td><td>Hotel Mar Azul</td><td>Ana Souza</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">Televendas</div></td>
+                <td><span class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-base-300 bg-base-100 px-2 py-0.5 text-xs font-medium"><span class="size-2 rounded-full bg-primary"></span>VIP</span></td><td><span class="badge badge-success badge-sm font-medium whitespace-nowrap">Faturado</span></td>
+                <td class="text-right">2.130,00</td><td class="text-right ">19,6%</td>
+              </tr>
+              <tr class="cursor-pointer hover:bg-base-200" onclick="location.href='pedido.html'">
+                <td class="font-medium text-primary">100237</td><td>26/11/2026</td><td>Mercadinho Bom Preço Ltda</td><td>Ana Souza</td>
+                <td><div>Pessoa Jurídica B2B</div><div class="text-xs text-base-content/70">Televendas</div></td>
+                <td><span class="text-base-content/40">—</span></td><td><span class="badge badge-success badge-sm font-medium whitespace-nowrap">Faturado</span></td>
+                <td class="text-right">1.745,00</td><td class="text-right ">18,9%</td>
+              </tr>
+          </tbody>
+          <tfoot><tr class="text-sm"><td colspan="7">10 pedidos · 9 sem os cancelados</td>
+            <td class="text-right font-semibold">22.404,74</td><td></td></tr></tfoot>
+        </table>
+        <div class="flex items-center justify-between border-t border-base-300 px-4 py-2 text-xs text-base-content/70">
+          <span>Página 1 de 1 · 25 por página</span><span>Margem só para quem tem a opção "vê margem"</span>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</div>
+
+</body>
+</html>
